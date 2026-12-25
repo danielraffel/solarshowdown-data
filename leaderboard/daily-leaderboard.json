@@ -41483,5 +41483,73 @@
         "net": -1.445388671875
       }
     }
+  },
+  {
+    "date": "2026-12-24",
+    "daniel": {
+      "generated": 13.100000381469727,
+      "consumed": 31.368046875,
+      "exported": 0.20000000298023224,
+      "imported": 42.5,
+      "discharged": 20.600000381469727,
+      "maxPv": 5.634,
+      "net": -18.068046490550042
+    },
+    "steve": {
+      "generated": 0,
+      "consumed": 1.445388671875,
+      "exported": 0,
+      "imported": 0,
+      "discharged": 1.7000000476837158,
+      "maxPv": 0,
+      "net": -1.445388671875
+    },
+    "winner": "Steve",
+    "highScores": {
+      "generatedMore": {
+        "winner": "Daniel",
+        "value": 13.100000381469727
+      },
+      "consumedLess": {
+        "winner": "Steve",
+        "value": 1.445388671875
+      },
+      "soldMore": {
+        "winner": "Daniel",
+        "value": 0.20000000298023224
+      },
+      "importedLess": {
+        "winner": "Steve",
+        "value": 0
+      },
+      "dischargedLess": {
+        "winner": "Steve",
+        "value": 1.7000000476837158
+      },
+      "highestMaxPv": {
+        "winner": "Daniel",
+        "value": 5.634
+      }
+    },
+    "stats": {
+      "daniel": {
+        "generated": 13.100000381469727,
+        "consumed": 31.368046875,
+        "exported": 0.20000000298023224,
+        "imported": 42.5,
+        "discharged": 20.600000381469727,
+        "maxPv": 5.634,
+        "net": -18.068046490550042
+      },
+      "steve": {
+        "generated": 0,
+        "consumed": 1.445388671875,
+        "exported": 0,
+        "imported": 0,
+        "discharged": 1.7000000476837158,
+        "maxPv": 0,
+        "net": -1.445388671875
+      }
+    }
   }
 ]
