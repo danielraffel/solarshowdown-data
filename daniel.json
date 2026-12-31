@@ -1,1 +1,1 @@
-{"generated":8.800000190734863,"consumed":25.26903515625,"exported":0.300000011920929,"imported":49.79999923706055,"discharged":17,"maxPv":6.48}
+{"generated":0,"consumed":0,"exported":0,"imported":0,"discharged":0,"maxPv":0,"error":"query failed for lux_Epv_all: invalid: error in building plan while starting program: cannot query an empty range"}
